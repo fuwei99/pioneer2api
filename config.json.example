@@ -1,0 +1,10 @@
+{
+  "target_url": "https://api.pioneer.ai",
+  "api_key": "YOUR_LOCAL_PROXY_API_KEY",
+  "pioneer_keys": [
+    "YOUR_PIONEER_API_KEY_1",
+    "YOUR_PIONEER_API_KEY_2"
+  ],
+  "host": "127.0.0.1",
+  "port": 8000
+}

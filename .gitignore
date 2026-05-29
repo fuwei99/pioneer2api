@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Sensitive configuration files containing private API keys
+config.json
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
